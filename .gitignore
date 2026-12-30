@@ -22,3 +22,5 @@
 !community/LOCAL_INTEGRATION_GUIDE.md
 !community/projects/
 !community/projects/*.md
+!community/proposals/
+!community/proposals/*.md

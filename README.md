@@ -46,6 +46,7 @@ python -X utf8 stronghold_maa/model_library.py install alphaark_carry_v4_bonus -
 - [v4/catalog.json](v4/catalog.json) 的 `models` 按 ID 描述适配器、版本和每个安装路径对应的 SHA-256。`parts` 记录每个 ZIP 的发布标签、大小、摘要和内部文件索引。
 - 同一模型 ID 的一个版本只对应一份确定的文件清单。更新时保留旧 Release，递增目录序号。更换原生可执行文件需要先在主程序审查并加入受信任的引擎。
 - 请将模型说明、来源、许可、输入输出协议和测试结果随提案提交。请勿直接提交权重、训练检查点、动态库或本地数据库。
+- 本地模型入库提案见 [community/proposals/20261230-local-models.md](community/proposals/20261230-local-models.md)（仅文本说明与校验记录，不含二进制）。
 
 ## 社区 AI 模型与训练项目索引
 
