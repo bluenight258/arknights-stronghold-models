@@ -1,6 +1,6 @@
 # Stronghold-RL（网页复刻版 AI 席位 PPO 训练与纯 JS 推理）
 
-> 仓库：[Stardust-minus/Stronghold-RL](https://github.com/Stardust-minus/Stronghold-RL) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-30
+> 仓库：[Stardust-minus/Stronghold-RL](https://github.com/Stardust-minus/Stronghold-RL) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-31
 
 ## 基本信息
 

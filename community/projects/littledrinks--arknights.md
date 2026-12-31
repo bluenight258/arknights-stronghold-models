@@ -1,6 +1,6 @@
 # LittleDrinks/arknights（统一策略测评、示范采集与原页面回放）
 
-> 仓库：[LittleDrinks/arknights](https://github.com/LittleDrinks/arknights) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-30
+> 仓库：[LittleDrinks/arknights](https://github.com/LittleDrinks/arknights) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-31
 
 ## 基本信息
 

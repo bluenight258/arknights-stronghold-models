@@ -1,6 +1,6 @@
 # Ark Play Core（DSH / Codex 插件共用原生 WebSocket 对局核心）
 
-> 仓库：[ArkStrongholdRL/ark-play-core](https://github.com/ArkStrongholdRL/ark-play-core) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-30
+> 仓库：[ArkStrongholdRL/ark-play-core](https://github.com/ArkStrongholdRL/ark-play-core) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-31
 
 ## 基本信息
 

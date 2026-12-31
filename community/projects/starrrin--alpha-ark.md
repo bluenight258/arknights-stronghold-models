@@ -1,6 +1,6 @@
 # starrrin/alpha-ark（AlphaArk 多人协同奖励与扩展策略分支）
 
-> 仓库：[starrrin/alpha-ark](https://github.com/starrrin/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-30
+> 仓库：[starrrin/alpha-ark](https://github.com/starrrin/alpha-ark) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-31
 
 ## 基本信息
 

@@ -1,6 +1,6 @@
 # ArkHarness 商店卡面识别 ONNX 视觉模型
 
-> 仓库：[ArkStrongholdRL/ArkHarness-ShopRecognition](https://github.com/ArkStrongholdRL/ArkHarness-ShopRecognition) · 分类：实机视觉识别与辅助模型 · 最近巡检：2026-12-30
+> 仓库：[ArkStrongholdRL/ArkHarness-ShopRecognition](https://github.com/ArkStrongholdRL/ArkHarness-ShopRecognition) · 分类：实机视觉识别与辅助模型 · 最近巡检：2026-12-31
 
 ## 基本信息
 

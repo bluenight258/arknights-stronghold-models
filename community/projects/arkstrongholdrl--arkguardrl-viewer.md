@@ -1,6 +1,6 @@
 # ArkGuardRL-Viewer（RL 轨迹诊断与原生战斗帧可视化台）
 
-> 仓库：[ArkStrongholdRL/ArkGuardRL-Viewer](https://github.com/ArkStrongholdRL/ArkGuardRL-Viewer) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-30
+> 仓库：[ArkStrongholdRL/ArkGuardRL-Viewer](https://github.com/ArkStrongholdRL/ArkGuardRL-Viewer) · 分类：高速 RL 仿真环境与测评基础设施 · 最近巡检：2026-12-31
 
 ## 基本信息
 

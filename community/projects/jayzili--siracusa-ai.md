@@ -1,6 +1,6 @@
 # Siracusa AI（铃兰叙拉古 V23 与维多利亚 V1 双路线 RL 模型）
 
-> 仓库：[JayziLi/siracusa-ai](https://github.com/JayziLi/siracusa-ai) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-30
+> 仓库：[JayziLi/siracusa-ai](https://github.com/JayziLi/siracusa-ai) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-31
 
 ## 基本信息
 

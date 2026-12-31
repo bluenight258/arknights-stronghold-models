@@ -1,6 +1,6 @@
 # Arknights Stronghold Protocol Toolkit（单人模拟 MCP / Codex Skill / DeepSeek 工具包）
 
-> 仓库：[CuteFu/arknights-stronghold-protocol-toolkit](https://github.com/CuteFu/arknights-stronghold-protocol-toolkit) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-30
+> 仓库：[CuteFu/arknights-stronghold-protocol-toolkit](https://github.com/CuteFu/arknights-stronghold-protocol-toolkit) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-31
 
 ## 基本信息
 

@@ -1,6 +1,6 @@
 # garrison-rl（卫戍协议：规程单人运营策略 PPO 实验）
 
-> 仓库：[CarlosDJY/garrison-rl](https://github.com/CarlosDJY/garrison-rl) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-30
+> 仓库：[CarlosDJY/garrison-rl](https://github.com/CarlosDJY/garrison-rl) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-31
 
 ## 基本信息
 
