@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "generated_by": "stronghold-ai-patrol",
-  "updated_at_utc": "2026-12-28T10:33:38Z",
-  "pack_count": 9,
+  "updated_at_utc": "2026-12-31T02:02:38Z",
+  "pack_count": 11,
   "integration_modes": {
     "alphaark_native_compat": "与本机 alphaark_cpu.exe 69 张量格式字节级同构，可直接 mount-alphaark 组装独立运行目录并做 status 握手自检",
     "alphaark_custom_rust_runtime": "定制扩展版 Rust 引擎权重（例如 ops15_env），拉取校验并生成独立桥接配置",
@@ -406,6 +406,102 @@
           "url": "https://raw.githubusercontent.com/UnknownGlyph/GarrisonFarm/main/models/ppo_l20_039.pt",
           "size_bytes": 4049749,
           "sha256": ""
+        }
+      ]
+    },
+    {
+      "pack_id": "archettto_alphaark_v040",
+      "name": "AlphaArk 原版 v0.4.0（6 层经济 + 统一单网摆位 v0.3.0 + 双层数表）",
+      "source_repo": "Archettto/alpha-ark",
+      "source_url": "https://github.com/Archettto/alpha-ark",
+      "release_tag": "v0.4.0",
+      "integration_mode": "alphaark_custom_rust_runtime",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 单人规程 20 与四人联机通用（V3_1_1）",
+      "runtime_notes": "经济权重 econ-v0.4.0 为新版 6 层架构（7,116,816 字节），摆位权重为统一单网 placement-v0.3.0.genrs（GenRS5，含真实敌方路径与召唤物，配 solo/coop 双层数表）；不兼容旧版 4,355,592 字节 alphaark_cpu.exe，需使用 AlphaArk v0.4.0 新引擎或 StrongholdMAA 0.8.41+ 统一 CPU 引擎加载。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/Archettto/alpha-ark",
+        "binary_name": "sh_env (alpha-ark v0.4.0) / stronghold_engine_cpu.exe (0.8.41+)",
+        "run_hint": "参考 Archettto/alpha-ark engine/FRONTEND.md 或在 StrongholdMAA 0.8.41+ 中选用 AlphaArk 0.4.0 配置"
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "econ-v0.4.0",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.4.0/econ-v0.4.0",
+          "size_bytes": 7116816,
+          "sha256": "fff9ab4cd64867fc10311d0bebe95e0bcd771b8488c649d2595e3241e853af3f"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "econ-v0.4.0.json",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.4.0/econ-v0.4.0.json",
+          "size_bytes": 4867,
+          "sha256": "38fc2d6619bb91cce96203ab951a26ac0dee55e8ebf788a4f21ebe04c718064a"
+        },
+        {
+          "role": "placement_weights",
+          "local_relpath": "placement-v0.3.0.genrs",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.4.0/placement-v0.3.0.genrs",
+          "size_bytes": 9567478,
+          "sha256": "b3a5b983090815574388e5d53534c6b194c93095cae14b90e76d66c655e1fca6"
+        },
+        {
+          "role": "layer_table_solo",
+          "local_relpath": "layer-table-solo-v0.4.0.json",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.4.0/layer-table-solo-v0.4.0.json",
+          "size_bytes": 490368,
+          "sha256": "9e9f966c00b864904a034e309aeae354ea1d2319c762d2eebbfe169f7aaca17f"
+        },
+        {
+          "role": "layer_table_coop",
+          "local_relpath": "layer-table-coop-v0.4.0.json",
+          "url": "https://github.com/Archettto/alpha-ark/releases/download/v0.4.0/layer-table-coop-v0.4.0.json",
+          "size_bytes": 490049,
+          "sha256": "cdf89a7395c4b94a81dde5e4c9d543aff952c3bfc50193d8f436bc100aa7f596"
+        }
+      ]
+    },
+    {
+      "pack_id": "yzmyt123456_alphaark_siracusa_s3",
+      "name": "alpha-ark-siracusa 叙拉古速杀权重包（rtx5080_v2_s3 + v3_4p_autof）",
+      "source_repo": "yzmyt123456/alpha-ark-siracusa",
+      "source_url": "https://github.com/yzmyt123456/alpha-ark-siracusa",
+      "release_tag": "v0.92-rtx5080-v3-4p-autof",
+      "integration_mode": "alphaark_custom_rust_runtime",
+      "auto_download_default": true,
+      "code_license": "GPL-3.0-or-later",
+      "weights_license": "CC BY-NC 4.0（严禁商用）",
+      "game_version": "卫戍协议：盟约 / 单人规程与四人联机终极模拟通用（V3_1_1，铃兰/贾维混训）",
+      "runtime_notes": "包含综合最强经济权重 rtx5080_v2_s3/net_latest 与 2026-12-31 最新四人纯速杀权重 rtx5080_v3_4p_autof/net_latest（均为 69 张量 4,355,592 字节 AlphaArk 格式，仅含纯经济权重不含跨仓库摆位网）；完整复现贝洛内/斥罪/锏一技能、跨 Ban 强开与自动对位需搭配原仓库定制 sh_env，也可作为纯经济权重导入统一权重库。",
+      "custom_runtime": {
+        "engine_repo": "https://github.com/yzmyt123456/alpha-ark-siracusa",
+        "binary_name": "sh_env (alpha-ark-siracusa)",
+        "run_hint": "参考 sira_abyss/MILESTONES.md 与 sira_abyss/cfg/bench_sira.py 加载 rtx5080_v2_s3 或 rtx5080_v3_4p_autof"
+      },
+      "files": [
+        {
+          "role": "econ_weights",
+          "local_relpath": "rtx5080_v2_s3/net_latest",
+          "url": "https://raw.githubusercontent.com/yzmyt123456/alpha-ark-siracusa/0a010a400ca9a76c78a53a8ed2d5b9c38462f1b8/sira_abyss/checkpoints/rtx5080_v2_s3/net_latest",
+          "size_bytes": 4355592,
+          "sha256": "8abccb3d7cf84a303f0f2ff6039acfd85e3d826b5155eb2c1b50eb807d8a71c9"
+        },
+        {
+          "role": "econ_meta",
+          "local_relpath": "rtx5080_v2_s3/net_latest.json",
+          "url": "https://raw.githubusercontent.com/yzmyt123456/alpha-ark-siracusa/0a010a400ca9a76c78a53a8ed2d5b9c38462f1b8/sira_abyss/checkpoints/rtx5080_v2_s3/net_latest.json",
+          "size_bytes": 2865,
+          "sha256": "b64b91aad4e715c2234b2abe6691124f7758ac757077980a92ee06dbd1fc7de6"
+        },
+        {
+          "role": "econ_weights_4p_autof",
+          "local_relpath": "rtx5080_v3_4p_autof/net_latest",
+          "url": "https://raw.githubusercontent.com/yzmyt123456/alpha-ark-siracusa/0a010a400ca9a76c78a53a8ed2d5b9c38462f1b8/sira_abyss/checkpoints/rtx5080_v3_4p_autof/net_latest",
+          "size_bytes": 4355592,
+          "sha256": "936bff214a3327d150d103e7e8dbe43381ab59aea6aec12b7af30bb7132b0545"
         }
       ]
     }

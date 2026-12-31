@@ -1,6 +1,6 @@
 # Stronghold Hub（跨平台多大脑实机作战台）
 
-> 仓库：[bombomdragon/arknights-stronghold-hub](https://github.com/bombomdragon/arknights-stronghold-hub) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-30
+> 仓库：[bombomdragon/arknights-stronghold-hub](https://github.com/bombomdragon/arknights-stronghold-hub) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-31
 
 ## 基本信息
 

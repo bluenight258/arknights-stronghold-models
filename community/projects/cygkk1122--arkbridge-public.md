@@ -1,6 +1,6 @@
 # ArkBridge（MaaCore 文字化 MCP / CLI 实机 Agent 桥接器）
 
-> 仓库：[cygkk1122/ArkBridge-Public](https://github.com/cygkk1122/ArkBridge-Public) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-30
+> 仓库：[cygkk1122/ArkBridge-Public](https://github.com/cygkk1122/ArkBridge-Public) · 分类：模型实机推理与多大脑生态 · 最近巡检：2026-12-31
 
 ## 基本信息
 

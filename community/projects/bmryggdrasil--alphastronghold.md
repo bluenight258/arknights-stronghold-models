@@ -1,6 +1,6 @@
 # AlphaStronghold（非对称实体 Transformer + 双脑协同进化）
 
-> 仓库：[bmryggdrasil/AlphaStronghold](https://github.com/bmryggdrasil/AlphaStronghold) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-30
+> 仓库：[bmryggdrasil/AlphaStronghold](https://github.com/bmryggdrasil/AlphaStronghold) · 分类：强化学习决策模型与训练框架 · 最近巡检：2026-12-31
 
 ## 基本信息
 
